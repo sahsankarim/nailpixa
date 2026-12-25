@@ -1,0 +1,21 @@
+# private: holds the inbox for contact form messages
+config.local.json
+local/
+.env*
+
+# made by scripts
+__pycache__/
+node_modules/
+pages/preview.html
+images/*-raw.png
+test-plugin/*-snippet.php
+
+# tools and system files
+.taste-skill/
+.claude/
+.DS_Store
+Thumbs.db
+
+# kept off GitHub: blog text (duplicate content) and internal notes
+posts/
+docs/
